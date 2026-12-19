@@ -2,7 +2,7 @@
 
 **I ran, checked, and interpreted all results.**
 
-##Summary
+## Summary
 With 60 pixels, designs with 12–15 elevation levels recovered the flooding–elevation curve with lower error (median RMSE about 0.06) than designs with 10 or fewer levels (about 0.10). But the step is mostly caused by one elevation band where 43 pixels sit at 115.40 m, so this exercise cannot separate "more levels" from "includes that band." A simulated upward elevation bias of 5–15 cm changed the errors little. Error on unsampled pixels (0.23–0.26) was larger than curve error in every design, because pixel-to-pixel scatter dominates
 
 ## Question
